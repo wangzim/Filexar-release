@@ -54,8 +54,6 @@ Or visit: https://github.com/wangzim/Filexar-release/releases
 
 Copyright © 2026 Filexar. All rights reserved.
 
-This software uses open-source components. See [NOTICE](NOTICE) for details.
-
 ---
 
 ## 🌟 Why Choose Filexar?
